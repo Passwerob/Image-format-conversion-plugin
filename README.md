@@ -1,79 +1,88 @@
 # Universal Format Converter Tool
 
-This is a powerful file format conversion tool that supports conversion between various common formats.
-Note: PDF generation only supports English documents.
+A powerful file format conversion tool that supports conversion between a wide range of common formats.
+**Note:** PDF generation supports **English documents only**.
 
-## 支持的格式
+## Supported Formats
 
-### 图片格式
-- **输入格式**: JPG, JPEG, PNG, BMP, TIFF, TIF, WebP, GIF
-- **输出格式**: JPG, PNG, BMP, TIFF, WebP, PDF
+### Image
 
-### 文档格式
-- **输入格式**: PDF, TXT, DOCX, DOC
-- **输出格式**: 
-  - PDF → JPG, PNG, TXT
-  - TXT → PDF
-  - DOCX → PDF, TXT, HTML
-  - DOC → PDF, TXT, HTML, DOCX
+* **Input:** JPG, JPEG, PNG, BMP, TIFF, TIF, WebP, GIF
+* **Output:** JPG, PNG, BMP, TIFF, WebP, PDF
 
-### 表格格式
-- **输入格式**: XLSX, XLS, CSV
-- **输出格式**: CSV, JSON, HTML
+### Document
 
-### 数据格式
-- **输入格式**: JSON, XML
-- **输出格式**: XML, TXT, CSV
+* **Input:** PDF, TXT, DOCX, DOC
+* **Output:**
 
-## 安装依赖
+  * PDF → JPG, PNG, TXT
+  * TXT → PDF
+  * DOCX → PDF, TXT, HTML
+  * DOC → PDF, TXT, HTML, DOCX
+
+### Spreadsheet
+
+* **Input:** XLSX, XLS, CSV
+* **Output:** CSV, JSON, HTML
+
+### Data
+
+* **Input:** JSON, XML
+* **Output:** XML, TXT, CSV
+
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 使用方法
+## Usage
 
-### 图形界面模式
+### GUI Mode
+
 ```bash
 python format_converter.py
 ```
 
-### 命令行模式
+### Command-Line Mode
+
 ```bash
 python format_converter.py -i input_file.docx -o output_file.pdf -f pdf
 ```
 
-## 功能特点
+## Features
 
-1. **图形界面**: 直观的GUI界面，支持拖拽操作
-2. **批量转换**: 支持同时转换多个文件
-3. **格式检测**: 自动检测文件格式并显示可转换的目标格式
-4. **进度显示**: 实时显示转换进度和状态
-5. **错误处理**: 完善的错误处理和日志记录
+1. **Graphical Interface:** Intuitive GUI with drag-and-drop support
+2. **Batch Conversion:** Convert multiple files at once
+3. **Format Detection:** Automatically detects input format and shows supported targets
+4. **Progress Display:** Real-time progress and status updates
+5. **Error Handling:** Robust error handling and logging
 
-## 特殊说明
+## Special Notes
 
-### Word文档转换
-- **DOCX文件**: 使用python-docx库进行读取和转换
-- **DOC文件**: 使用pywin32库通过Microsoft Word进行转换（需要安装Microsoft Word）
+### Word Document Conversion
 
-### 中文支持
-- 支持中文字体显示
-- 自动处理中文编码问题
+* **DOCX files:** Read and convert using `python-docx`
+* **DOC files:** Converted via Microsoft Word through `pywin32` (requires Microsoft Word installed)
 
-## 注意事项
+### Chinese Language Support
 
-1. 转换DOC文件需要安装Microsoft Word
-2. 某些转换可能需要较长时间，请耐心等待
-3. 建议在转换大文件前先备份原文件
-4. 转换后的文件会保存在指定的输出目录中
+* Proper rendering of Chinese fonts
+* Automatic handling of Chinese text encodings
 
-## 系统要求
+## Important Notes
 
-- Python 3.7+
-- Windows 10/11 (用于DOC文件转换)
-- 足够的磁盘空间用于临时文件
+1. Converting **DOC** files requires Microsoft Word to be installed
+2. Some conversions may take longer depending on file size and content
+3. It’s recommended to back up large files before conversion
+4. Converted files are saved to the specified output directory
 
-## 许可证
+## System Requirements
 
-MIT License 
+* Python 3.7+
+* Windows 10/11 (required for **DOC** file conversion)
+* Sufficient disk space for temporary files
+
+## License
+
+MIT License
